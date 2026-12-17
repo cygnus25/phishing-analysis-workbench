@@ -1,0 +1,10 @@
+From: bad header <malformed@sample.example
+Subject: Broken MIME example
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="missing-end"
+
+This body intentionally omits the multipart boundary terminator.
+--missing-end
+Content-Type: text/plain
+
+Malformed but inert training content.

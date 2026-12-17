@@ -1,0 +1,6 @@
+From: Notices <mail@updates.example>
+Subject: Review the notice
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+
+<html><body><p>Sign in at <a href="https://accounts.test/secure">https://login.example/secure</a></p></body></html>

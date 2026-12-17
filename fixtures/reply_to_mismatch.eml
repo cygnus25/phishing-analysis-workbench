@@ -1,0 +1,7 @@
+From: Billing <billing@invoice.example>
+Reply-To: external desk <reply@contact.test>
+Subject: Question about your invoice
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+
+Please reply to discuss invoice number 1001. This is fictional training data.

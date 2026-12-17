@@ -1,0 +1,7 @@
+From: Administrator <admin@organization.example>
+Subject: Access notice
+Authentication-Results: mx.receiver.test; spf=pass; dkim=pass; dmarc=pass
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+
+This fictional message includes a sender-supplied Authentication-Results claim. Verify it through trusted receiver logs.

@@ -1,0 +1,16 @@
+From: Shared Docs <share@files.example>
+Subject: Shared report
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="fixture"
+
+--fixture
+Content-Type: text/plain; charset=utf-8
+
+Please review the attached fictional file.
+--fixture
+Content-Type: application/x-msdownload
+Content-Disposition: attachment; filename="Quarterly_Report.pdf.exe"
+Content-Transfer-Encoding: base64
+
+SU5FUlQgREVNTyBCWVRFUyBPTkxZ
+--fixture--
