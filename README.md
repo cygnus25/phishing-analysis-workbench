@@ -2,7 +2,7 @@
 
 An offline, zero-dependency Python CLI and loopback web UI for practicing explainable SOC email triage. It parses bounded `.eml` files, extracts inert evidence, applies deterministic heuristic rules, and generates default-redacted reports without network access, payload execution, or persistent storage.
 
-![Phishing Email Analysis Workbench: 170 verified checks and bounded offline rule engine](assets/phishing-workbench-overview.svg)
+![Phishing Email Analysis Workbench: 170 verified checks and bounded offline rule engine](assets/phishing-workbench-overview.jpg)
 
 > [!IMPORTANT]
 > Findings are deterministic heuristic observations, not proof of malicious intent, and `no-obvious-indicators` never means a message is safe. No DNS lookups, reputation checks, or SPF/DKIM/DMARC cryptographic validations are performed.
